@@ -1,1 +1,10 @@
 Welcome to the Snacc wiki!
+
+# _**S N A C C**_
+
+* MVP List
+* Schema
+* Sample State
+* Frontend routes
+* Backend routes
+
