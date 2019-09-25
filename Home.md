@@ -3,7 +3,7 @@ Welcome to the Snacc wiki!
 # _**S N A C C**_
 
 * [MVP List](https://github.com/jdcapili/Snacc/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/jdcapili/Snacc/wiki/Schema)
 * Sample State
 * Frontend routes
 * Backend routes
