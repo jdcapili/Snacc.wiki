@@ -2,7 +2,7 @@ Welcome to the Snacc wiki!
 
 # _**S N A C C**_
 
-* MVP List
+* [MVP List](https://github.com/jdcapili/Snacc/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend routes
