@@ -62,7 +62,7 @@
 | updated_at  | datetime  | not null              |
 * index on admin_id
 
-#Join tables
+# Join tables
 
 ## channel-users
 | Column Name | Data Type | Details               |
