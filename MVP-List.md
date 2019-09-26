@@ -20,6 +20,6 @@ Snacc, a Slack clone, is a messaging application primarily used as a collaborati
 * User can send a message to another user
 ### 6. Teams or multi-person DM(10/10/2019 2days)
 * Users can create a Team
-* Users can create a multi-person DM(10/12/2019 0.5day)
+* Users can create a multi-person DM
 
-### 7. Production README
+### 7. Production README(10/12/2019 0.5day)
