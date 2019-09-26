@@ -61,3 +61,41 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * index on admin_id
+
+#Join tables
+
+## channel-users
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| channel_id  | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* index on channel_id
+* index on user_id
+* users can "subscribe" to multiple channels
+
+## dm_groups-users
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| dm_group_id | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* index on dm_group_id
+* index on user_id
+* users can be on multiple DM groups.
+
+## workspace_users
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| channel_id  | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* index on channel_id
+* index on user_id
+* workspaces can have multiple users and channels
