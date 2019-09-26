@@ -1,4 +1,4 @@
-Welcome to the Snacc wiki!
+[Sample State](https://github.com/jdcapili/Snacc/wiki/Sample-State)Welcome to the Snacc wiki!
 
 # _**S N A C C**_
 
