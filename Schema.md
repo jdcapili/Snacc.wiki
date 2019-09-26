@@ -10,11 +10,10 @@
 | session_token   | string   | not null,indexed, unique  |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
-
 * index on email, unique: true
 * index on session_token, unique: true
 
-***
+
 
 ## messages
 
@@ -36,9 +35,29 @@
 |-------------------|----------|---------------------------|
 | id                | integer  | not null, primary key     |
 | name              | string   | not null                  |
-| is_direct_message | boolean  | not null, default: false  |
+| workspace_id      | boolean  | not null, foreign key     |
 | creator_id        | boolean  | not null, foreign key     |
 | created_at        | datetime | not null                  |
 | updated_at        | datetime | not null                  |
+* index on workspace_id
 * index on creator_id
 * creator_id references to users
+
+## dm_groups
+| Column Name | Datatype | Details               |
+|-------------|----------|-----------------------|
+| id          | integer  | not null, primary key |
+| creator_id  | integer  | not null, foreign key |
+| created_at  | datetime | not null              |
+| updated_at  | datetime | not null              |
+* index on creator_id
+
+## workspaces
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| admin_id    | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* index on admin_id
