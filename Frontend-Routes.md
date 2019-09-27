@@ -1,11 +1,19 @@
 # Frontend Routes
 
 Our component are organized as follows
-* Root
-  * App
-    * NavBar
-    * (main component goes here)
-    * Footer
-
-The following routes, defined in App, will render components between NavBar and Footer.
-
+* `/` : Splash page
+* `Root`
+  * `App`
+    * `NavBar`
+    * `Sidebar`
+      * `SidebarHeader` (dropdown with signout, etc...)
+      * `ChannelsIndex`
+      * `DMGroupsIndex`
+    * `Main`: `/api/workspace/:workspaceId`
+      * `Channel`: `/channels/:channelId`
+        * `MessagesIndex`
+          * `Message`:  `/messages/:id`
+      * `DMGroup`: `/dmGroups/:dmGroupId`
+        * `MessagesIndex`
+          * `Message`: `/messages/:id`
+      * `MessageFrom`
