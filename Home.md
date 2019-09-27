@@ -5,6 +5,6 @@ Welcome to the Snacc wiki!
 * [MVP List](https://github.com/jdcapili/Snacc/wiki/MVP-List)
 * [Schema](https://github.com/jdcapili/Snacc/wiki/Schema)
 * [Sample State](https://github.com/jdcapili/Snacc/wiki/Sample-State)
-* Frontend routes
+* [Frontend Routes](https://github.com/jdcapili/Snacc/wiki/Frontend-Routes)
 * Backend routes
 
