@@ -8,24 +8,24 @@
 * `POST /api/users` => UsersController#destroy, delete account
 
 ## `session`
-* `POST`
-* `DELETE`
+* `POST /api/session` => SessionsController#create
+* `DELETE /api/session` => SessionsController#destroy
 
 ## `messages`
-* `GET`
-* `POST`
-* `PATCH`
-* `DELETE`
+* `GET /api/messages/:id` => MessagesController#show
+* `POST /api/messages` => MessageController#create
+* `PATCH /api/messages/:id` => MessagesController#update
+
 
 ## `workspaces`
-* `GET` (fetch data associated with the workspace)
-* `POST`
+* `GET /api/workspaces/:id` => WorkspacesController#show (fetch data associated with the workspace)
+* `POST /api/workspaces` => WorkspacesController#create
 
 ## `channels`
-* `GET`
-* `POST`
-* `DELETE`
+* `GET /api/workspaces/:workspace_id/channels/:id` => ChannelsController#show
+* `POST /api/workspaces/:workspace_id/channels` => ChannelsController#create
+* `DELETE /api/channels/:id` => ChannelsController#destroy
 
 ## `dm_groups`
-* `GET`
-* `POST`
+* `GET /api/workspaces/:workspace_id/dm_groups/:id` => ChannelsController#show
+* `POST /api/workspaces/:workspace_id/dm_groups` => ChannelsController#create
