@@ -6,8 +6,8 @@
                 id: 2,
                 display_name: "Rand User1",
                 img_avatar: "assets/avatars/rand.png",
-                message_id: [2,16,25],
-                channel_id: [23,25]
+                message_ids: [2,16,25],
+                channel_ids: [23,25]
             },
             4: {
                 ...
@@ -17,6 +17,7 @@
             3: {
                 id: 3,
                 body: "I need help finishing my project!",
+                created_at: 01-01-19 Tuesday 11:11 AM,
                 author_id: 2,
                 channel_id: 24
 
@@ -24,6 +25,7 @@
             8: {
                 id: 8,
                 body: "Any plans for lunch guys?",
+                created_at: 01-01-19 Tuesday 01:35 PM,
                 author_id: 4,
                 channel_id: 41
 
