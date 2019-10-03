@@ -9,7 +9,7 @@ Our component are organized as follows
       * `SidebarHeader` (dropdown with signout, etc...)
       * `ChannelsIndex`
       * `DMGroupsIndex`
-    * `Main`: `/api/workspace/:workspaceId`
+    * `Main`:
       * `Channel`: `/channels/:channelId`
         * `MessagesIndex`
           * `Message`:  `/messages/:id`
