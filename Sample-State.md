@@ -37,7 +37,7 @@
         channels: {
             15: {
                 id: 15,
-                name: "Project 51",
+                channel_name: "Project 51",
                 workspace_id: 17,
                 creator_id: 2,
                 member_ids: [2,3,7,9],
