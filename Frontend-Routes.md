@@ -16,4 +16,5 @@ Our component are organized as follows
       * `DMGroup`: `/dmGroups/:dmGroupId`
         * `MessagesIndex`
           * `Message`: `/messages/:id`
-      * `MessageFrom`
+      * `MessageForm`
+      * `ModalForm` (for Channel and DMGroup creation)
