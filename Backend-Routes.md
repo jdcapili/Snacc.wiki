@@ -16,16 +16,11 @@
 * `POST /api/messages` => MessageController#create
 * `PATCH /api/messages/:id` => MessagesController#update
 
-
-## `workspaces`
-* `GET /api/workspaces/:id` => WorkspacesController#show (fetch data associated with the workspace)
-* `POST /api/workspaces` => WorkspacesController#create
-
 ## `channels`
-* `GET /api/workspaces/:workspace_id/channels/:id` => ChannelsController#show
-* `POST /api/workspaces/:workspace_id/channels` => ChannelsController#create
+* `GET /api/channels/:id` => ChannelsController#show
+* `POST /api/channels` => ChannelsController#create
 * `DELETE /api/channels/:id` => ChannelsController#destroy
 
 ## `dm_groups`
-* `GET /api/workspaces/:workspace_id/dm_groups/:id` => ChannelsController#show
-* `POST /api/workspaces/:workspace_id/dm_groups` => ChannelsController#create
+* `GET /api/dm_groups/:id` => ChannelsController#show
+* `POST /api/dm_groups` => ChannelsController#create
