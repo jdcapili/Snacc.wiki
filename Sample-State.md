@@ -38,7 +38,8 @@
                 name: "Project 51",
                 workspace_id: 17,
                 creator_id: 2,
-                member_ids: [3,7,9]
+                member_ids: [2,3,7,9],
+                message_ids: [2,4,16]
             },
             19: {
                 ...
@@ -47,20 +48,11 @@
         dm_groups: {
             22: {
                 id: 22,
+                group_name: 'Rand User1, Rick, Morty, Summer',
                 creator_id: 2,
-                member_ids: [5,7,12]
+                member_ids: [5,7,12],
+                message_ids: [1,3,4,15]
 
-            },
-            30: {
-                ...
-            }
-        },
-        workspaces: {
-            20: {
-                id: 20,
-                name: "C 137",
-                admin_id: 11
-                member_ids: [15,18,20]
             },
             30: {
                 ...
@@ -72,7 +64,7 @@
             channel: ['channel name cannot be blank']
         },
         session: {
-            currentUserId: 1213
+            id: 1213
         }
     }
 }
