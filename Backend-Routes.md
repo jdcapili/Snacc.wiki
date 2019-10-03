@@ -12,11 +12,11 @@
 * `DELETE /api/session` => SessionsController#destroy
 
 ## `messages`
-* `GET /api/messages/:id` => MessagesController#show
 * `POST /api/messages` => MessageController#create
 * `PATCH /api/messages/:id` => MessagesController#update
 
 ## `channels`
+* `GET /api/channels` => ChannelsController#index
 * `GET /api/channels/:id` => ChannelsController#show
 * `POST /api/channels` => ChannelsController#create
 * `DELETE /api/channels/:id` => ChannelsController#destroy
