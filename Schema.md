@@ -17,13 +17,15 @@
 
 ## messages
 
-| Column Name | Datatype | Details                        |
-|-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
-| body        | string   | not null                       |
-| author_id   | integer  | not null, indexed, foreign key |
-| created_at  | datetime | not null                       |
-| updated_at  | datetime | not null                       |
+| Column Name       | Datatype | Details                        |
+|-------------------|----------|--------------------------------|
+| id                | integer  | not null, primary key          |
+| body              | string   | not null                       |
+| author_id         | integer  | not null, indexed, foreign key |
+| messageable_type  | string   | not null, indexed, foreign key |
+| messageable_id    | integer  | not null, indexed, foreign key |
+| created_at        | datetime | not null                       |
+| updated_at        | datetime | not null                       |
 * index on author_id
 * index on channel_id
 * author_id references users
